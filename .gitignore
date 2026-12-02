@@ -1,0 +1,18 @@
+# Môi trường ảo và cache của Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+
+# Bí mật: không bao giờ đưa lên Git
+.env
+*.key
+
+# Dữ liệu sinh ra, file tạm
+*.db
+*.log
+*.tar.gz
+.DS_Stor
